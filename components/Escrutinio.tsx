@@ -105,7 +105,7 @@ const RegionCard = ({ data, title, isMain = false }: { data: EleccionesData, tit
       padding: { bottom: 20 },
     },
     plugins: {
-      legend: { display: true },
+      legend: { display: false },
       tooltip: {
         enabled: true,
         callbacks: {
